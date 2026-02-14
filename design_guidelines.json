@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "persona": "E1",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Generic 'SaaS Blue' or 'Teal' (#1B93A4)",
+      "Inter font for headings",
+      "Center-aligned everything",
+      "Gradient overload (>20%)",
+      "Default Bootstrap/Material layouts"
+    ]
+  },
+  "theme_strategy": {
+    "mode": "light",
+    "archetype": "Organic & Earthy (Archetype 1) fused with Swiss High-Contrast (Archetype 4)",
+    "emotional_goal": "Efficient, Transparent, Community-Driven",
+    "visual_vibe": "Industrial Cleanliness. Waste Management as Logistics. High contrast data on organic backgrounds."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "installation": "Import from Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;600;800&display=swap');",
+    "usage_rules": {
+      "headings": "font-manrope font-bold tracking-tight text-slate-900",
+      "subheadings": "font-manrope font-semibold tracking-normal text-slate-600 uppercase text-xs",
+      "body": "font-dm-sans text-slate-700 leading-relaxed",
+      "data_values": "font-manrope font-extrabold tracking-tighter",
+      "captions": "font-dm-sans text-slate-500 text-sm"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Deep Moss",
+        "hex": "#15803d",
+        "tailwind": "bg-green-700",
+        "usage": "Primary Actions, Active States, 'Clean' Status"
+      },
+      "secondary": {
+        "name": "Slate Charcoal",
+        "hex": "#0f172a",
+        "tailwind": "bg-slate-900",
+        "usage": "Headings, Strong Borders, Navigation"
+      },
+      "accent": {
+        "name": "Signal Orange",
+        "hex": "#f97316",
+        "tailwind": "bg-orange-500",
+        "usage": "Warnings, 'Medium Fill' Status, CTAs"
+      },
+      "critical": {
+        "name": "Alert Red",
+        "hex": "#dc2626",
+        "tailwind": "bg-red-600",
+        "usage": "Errors, 'Critical Fill' (>75%) Status"
+      },
+      "background": {
+        "main": "#f8fafc",
+        "card": "#ffffff",
+        "sidebar": "#f1f5f9"
+      }
+    },
+    "gradients": {
+      "allowed": false,
+      "exception": "Subtle noise overlays or very faint mesh gradients (max 5% opacity) for hero sections only."
+    },
+    "contrast_rules": {
+      "text_on_primary": "text-white",
+      "text_on_background": "text-slate-900",
+      "borders": "border-slate-200"
+    }
+  },
+  "layout": {
+    "spacing_system": {
+      "base": "Generous. Use p-6 or p-8 for cards. Gap-6 for grids.",
+      "container_padding": "px-4 md:px-8 lg:px-12",
+      "section_spacing": "py-12 md:py-20"
+    },
+    "grid_strategy": {
+      "dashboard": "Bento Grid (Mode B). Dense but breathable. Use col-span-2 for main charts, col-span-1 for stats.",
+      "mobile": "Single column stack. Bottom navigation bar fixed.",
+      "marketing": "Tetris Grid (Mode A). Asymmetrical."
+    },
+    "border_radius": {
+      "cards": "rounded-xl",
+      "buttons": "rounded-full (Pill shape)",
+      "inputs": "rounded-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 shadow-lg hover:shadow-xl transition-all duration-300",
+      "secondary": "bg-white border border-slate-200 text-slate-900 hover:bg-slate-50",
+      "ghost": "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+    },
+    "cards": {
+      "style": "bg-white border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300",
+      "content_padding": "p-6"
+    },
+    "inputs": {
+      "style": "bg-slate-50 border-transparent focus:border-slate-300 focus:bg-white transition-colors h-12"
+    },
+    "maps": {
+      "library": "Leaflet (react-leaflet)",
+      "style": "Custom markers using SVGs. Green (Low), Yellow (Med), Red (High). Map tiles: CartoDB Positron (Clean/Light)."
+    },
+    "charts": {
+      "library": "Recharts",
+      "style": "Minimalist. Remove grid lines if possible. Use curveMonotone. Tooltips must be custom styled (bg-slate-900 text-white)."
+    }
+  },
+  "visual_enhancers": {
+    "shadows": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+    "textures": "Use a subtle noise texture overlay on the dashboard background to reduce digital flatness.",
+    "icons": "Lucide React (Stroke width 1.5px)",
+    "motion": {
+      "hover": "transform: translateY(-2px)",
+      "page_load": "opacity-0 to opacity-100 duration-500",
+      "list_item": "staggered entrance"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1763615834709-cd4b196980db?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwY2FtcHVzJTIwc3R1ZGVudHMlMjB3YWxraW5nfGVufDB8fHx8MTc3MTA1MjcwNHww&ixlib=rb-4.1.0&q=85",
+        "description": "Modern university campus building with students, suitable for login/landing page background."
+      },
+      {
+        "category": "bin_example",
+        "url": "https://images.unsplash.com/photo-1627072586323-aafafbf84c4a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwzfHxyZWN5Y2xpbmclMjBiaW5zJTIwaW4lMjBwYXJrfGVufDB8fHx8MTc3MTA1MjcwOHww&ixlib=rb-4.1.0&q=85",
+        "description": "Black trash bin on grass, suitable for 'Report Issue' or 'Bin Details' mockups."
+      },
+      {
+        "category": "staff_avatar",
+        "url": "https://images.unsplash.com/photo-1646579219100-06ce3ae6302b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBjbGVhbmVyJTIwamFuaXRvciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MTA1MjcwNHww&ixlib=rb-4.1.0&q=85",
+        "description": "Staff member avatar for task assignment view."
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "Follow the E1 persona. Do not create a generic Bootstrap-looking dashboard. Use the specified fonts and spacing. Prioritize the 'Bento' grid layout for the dashboard.",
+    "mobile_first": "Ensure the 'Cleaner' view is strictly mobile-optimized with large touch targets (min 44px).",
+    "map_integration": "Use 'react-leaflet'. Custom markers are mandatory. Do not use default blue pins. Use colored circles or custom SVG icons representing bins.",
+    "testing": "Add data-testid to all interactive elements (buttons, inputs, list items).",
+    "files": "You are working with .js files in a React environment. Ensure all imports are correct."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for overlays/modals.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters for icons.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports.",
+    "Use 'sonner' for toasts."
+  ]
+}
